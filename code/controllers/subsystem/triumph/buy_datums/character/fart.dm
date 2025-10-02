@@ -1,4 +1,4 @@
-/datum/triumph_buy/fart
+/* /datum/triumph_buy/fart
 	name = "Fart Ability"
 	desc = "Gain an ability to loudly fart to everyone around you!"
 	triumph_buy_id = TRIUMPH_BUY_FART
@@ -12,4 +12,4 @@
 /datum/triumph_buy/fart/on_after_spawn(mob/living/carbon/human/H)
 	. = ..()
 	H.add_spell(/datum/action/cooldown/spell/undirected/fart)
-	on_activate()
+	on_activate() /*
